@@ -17,12 +17,12 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eh028_000.yaml, hash: 'sha256:a862647501f650f5f6b3746c1d602ecfd5a81806306e57e0c4dd0b1031bb49b0'}
+  - {seq: 0, filename: KR3eh028_000.yaml, hash: 'sha256:054066cc9c07051597eccb94d6c1a4f3da27b60f6158bb188f88f56406300ed7'}
   - {seq: 1, filename: KR3eh028_001.yaml, hash: 'sha256:cd7712e52a359c4e34166cf1b75a2dbc11c9f459b67a322fcb14748ee517aade'}
   - {seq: 3, filename: KR3eh028_003.yaml, hash: 'sha256:654c94340df7871ca441609471a06fbf02875e43861ab93cea6260ed609a200f'}
-  - {seq: 0, filename: KR3eh028_000.yaml, hash: 'sha256:a862647501f650f5f6b3746c1d602ecfd5a81806306e57e0c4dd0b1031bb49b0'}
+  - {seq: 0, filename: KR3eh028_000.yaml, hash: 'sha256:054066cc9c07051597eccb94d6c1a4f3da27b60f6158bb188f88f56406300ed7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eh028_000.markers.yaml, hash: 'sha256:c36729e6c7f1f594bb7883ec2b43e491f5ea3558954562dae0b175f6ba554bf6'}
+  - {seq: 0, role: markers, filename: assets/KR3eh028_000.markers.yaml, hash: 'sha256:75552105a6a9e5d4106ca03876fe6f3742f4f53344bff4b05494c35163015169'}
   - {seq: 1, role: markers, filename: assets/KR3eh028_001.markers.yaml, hash: 'sha256:507b52c15014d9d1899e1006d1e89347355fda1be1cd1e4ff279876fb3d62410'}
   - {seq: 3, role: markers, filename: assets/KR3eh028_003.markers.yaml, hash: 'sha256:4179360caf4283cdd186cd2089a7d69467250f4c1491b685dc7769638dc299ab'}
 table_of_contents:
@@ -30,7 +30,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eh028_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 439
   label: 自序
@@ -40,7 +40,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eh028_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 439
     - 1112
   label: 序
@@ -50,7 +50,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eh028_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 1112
     - 1753
   label: 序
@@ -61,8 +61,8 @@ table_of_contents:
     marker_id: KR3eh028_jc_000-d5.h1s1
     span:
     - body
-    - 0
-    - 436
+    - 753
+    - 1189
   label: 吳師朗傳
   type: section
   level: 1
@@ -71,8 +71,8 @@ table_of_contents:
     marker_id: KR3eh028_jc_000-d5d2
     span:
     - body
-    - 4
-    - 436
+    - 757
+    - 1189
   label: 白岳程芝云撰
   type: section
   level: 2
@@ -12470,13 +12470,13 @@ table_of_contents:
     seq: 0
     marker_id: KR3eh028_jc_000-d58.h1s1
     span:
-    - front
+    - body
     - 0
     - 753
   label: 後序
   type: section
   level: 1
-hash: sha256:ebacd0a5fe72870c356d4a110aea7a7e683c9171f24661e70b6c7723f958447d
+hash: sha256:197d4f90c7b160b3e32f94c9d83a92d336a4c7f7637a577336eaa5c68210bbc7
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
